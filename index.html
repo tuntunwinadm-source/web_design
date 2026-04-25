@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="#">Logo</a></div>
+
+            <ul class="navbar">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact Us</a></li>
+
+                <i class="fa fa-x nav_close"></i>
+            </ul>
+
+            <i class="fa fa-bars nav_open"></i>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home">
+            <div class="banner_title">
+                <h1 data-aos="fade-up">LOREM IPSUM</h1>
+                <p data-aos="fade-up" data-aos-delay="300">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas nulla magni culpa impedit, velit
+                    quisquam doloremque delectus necessitatibus, unde eos, incidunt totam magnam. Debitis vel optio
+                    voluptatem voluptate quae molestiae.</p>
+            </div>
+
+            <div class="banner_image" data-aos="fade-right" data-aos-duration="1000">
+                <img src="images/banner_img.png" alt="akjsdjhagfjagsjhfajhgf">
+            </div>
+        </section>
+
+        <!-- About-Us -->
+        <section id="about">
+            <h1>About Us</h1>
+            <div class="about_container">
+                <div class="image" data-aos="fade-left">
+                    <img src="images/banner_img.png" alt="">
+                </div>
+
+                <div class="description">
+                    <p data-aos="fade-right">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea voluptatum eos molestiae, pariatur
+                        incidunt reprehenderit aut excepturi eaque? Cumque libero sapiente quidem facilis. Dignissimos,
+                        modi. Voluptatibus molestias alias mollitia facilis?</p>
+
+                    <p data-aos="fade-right" data-aos-delay="300">Lorem ipsum dolor sit amet consectetur adipisicing elit. Id pariatur, doloremque at aliquid
+                        fugit, commodi natus distinctio quo labore odit in repellendus dolores facere corrupti
+                        aspernatur, quibusdam impedit qui? Dolore.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section id="products">
+            <div class="product_header">
+                <h2>Our Products</h2>
+            </div>
+
+            <div class="product_container">
+                <div class="product_card">
+                    <div class="image">
+                        <img src="images/p_10.png" alt="">
+                        <div class="icon">
+                            <span><i class="fa-regular fa-heart"></i></span>
+                            <span><i class="fa-regular fa-eye"></i></span>
+                        </div>
+
+                    </div>
+
+                    <div class="detail">
+                        <small>Pc/ Accessories</small>
+                        <p class="title">Computer</p>
+                        <p class="price">199.00</p>
+                    </div>
+                </div>
+                <div class="product_card">
+                    <div class="image">
+                        <img src="images/p_10.png" alt="">
+                        <div class="icon">
+                            <span><i class="fa-regular fa-heart"></i></span>
+                            <span><i class="fa-regular fa-eye"></i></span>
+                        </div>
+
+                    </div>
+
+                    <div class="detail">
+                        <small>Pc/ Accessories</small>
+                        <p class="title">Computer</p>
+                        <p class="price">199.00</p>
+                    </div>
+                </div>
+                <div class="product_card">
+                    <div class="image">
+                        <img src="images/p_10.png" alt="">
+                        <div class="icon">
+                            <span><i class="fa-regular fa-heart"></i></span>
+                            <span><i class="fa-regular fa-eye"></i></span>
+                        </div>
+
+                    </div>
+
+                    <div class="detail">
+                        <small>Pc/ Accessories</small>
+                        <p class="title">Computer</p>
+                        <p class="price">199.00</p>
+                    </div>
+                </div>
+                <div class="product_card">
+                    <div class="image">
+                        <img src="images/p_10.png" alt="">
+                        <div class="icon">
+                            <span><i class="fa-regular fa-heart"></i></span>
+                            <span><i class="fa-regular fa-eye"></i></span>
+                        </div>
+
+                    </div>
+
+                    <div class="detail">
+                        <small>Pc/ Accessories</small>
+                        <p class="title">Computer</p>
+                        <p class="price">199.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery">
+            <div class="gallery_header">
+                <h2>Our Gallery</h2>
+            </div>
+
+            <div class="gallery_slider">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="images/slider1.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/slider2.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/slider1.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/slider2.jpg" alt=""></div>
+                    </div>
+
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact-Us -->
+        <section id="contact">
+            <div class="contact_container">
+                <h2>Contact Us</h2>
+                <form action="">
+                    <div class="first_row">
+                        <div>
+                            <label for="">Username</label>
+                            <input type="text">
+                        </div>
+                        <div>
+                            <label for="">Email</label>
+                            <input type="email">
+                        </div>
+                    </div>
+                    <div class="second_row">
+                        <div>
+                            <label for="">Category</label>
+                            <select>
+                                <option>Customer Service</option>
+                                <option>Purchase</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>DOB</label>
+                            <input type="datetime-local">
+                        </div>
+                        <div>
+                            <label>Phone</label>
+                            <input type="number">
+                        </div>
+                    </div>
+                    <div class="third_row">
+                        <div>
+                            <label>Message</label>
+                            <textarea></textarea>
+                        </div>
+                    </div>
+                    <button class="form_btn" type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; My website. All right reserve.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            speed: 300,
+            autoplay: {
+                delay: 3000,
+                pauseOnMouseEnter: true,
+            },
+            // coverflow, fade, cube, flip
+            // effect: 'cube',
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+            breakpoints: {
+                1024: {
+                    slidesPerView: 2,
+                    spaceBetween: 40,
+
+                }
+            },
+
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+
+        });
+    </script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
